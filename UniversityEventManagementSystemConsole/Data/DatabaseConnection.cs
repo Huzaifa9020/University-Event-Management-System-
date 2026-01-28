@@ -13,7 +13,7 @@ namespace UniversityEventManagement.Data
 
         // Step 3: Connection string (adjust credentials)
         private readonly string _connectionString =
-            "server=localhost;database=university_event_management;uid=root;pwd=root123;";
+            "server=localhost;database=university_event_management;uid=root;pwd=root;";
 
         // Step 4: Private constructor (prevents external instantiation)
         private DatabaseConnection()
