@@ -1,0 +1,1 @@
+The University Event Management System is a C# console-based application designed to manage university events efficiently. It allows organizers to create, update, view, and delete events, while students receive notifications about new or updated events. The system uses a MySQL database for persistent storage and follows object-oriented programming principles.
